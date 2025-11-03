@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "hybrid-voice-assistant"
+version = "0.1.0"
+description = "A hybrid voice assistant that integrates various functionalities."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+vosk = "*"
+speechrecognition = "*"
+pyttsx3 = "*"
+python-vlc = "*"
+requests = "*"
+google-auth = "*"
+google-api-python-client = "*"
+google-auth-oauthlib = "*"
+Flask = { version = "*", optional = true }
+
+[tool.poetry.dev-dependencies]
+pytest = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

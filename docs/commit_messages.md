@@ -1,0 +1,11 @@
+Suggested commit messages
+- feat: add VOSK offline STT
+- feat: add music player using python-vlc
+- feat: add local calendar JSON storage
+- feat: add TTS via pyttsx3
+- fix: handle missing credentials.json gracefully
+- fix: improve file locking for calendar JSON
+- test: add calendar_local unit tests
+- test: add intent_router parsing tests
+- chore: add CI workflow
+- docs: update README and packaging notes

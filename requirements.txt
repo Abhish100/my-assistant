@@ -1,0 +1,10 @@
+vosk
+speechrecognition
+pyttsx3
+python-vlc
+requests
+google-auth
+google-api-python-client
+google-auth-oauthlib
+Flask
+pytest
