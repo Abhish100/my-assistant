@@ -44,3 +44,7 @@ Contributing
 
 License
 - MIT (adjust as needed)
+
+---
+
+**New package:** `hybrid_assistant` — a minimal hybrid offline–online voice assistant scaffold lives in the `hybrid_assistant/` directory (VOSK STT, pyttsx3 TTS, OpenWeather integration, file-based calendar, and tests). See `hybrid_assistant/README.md` for setup and usage.

@@ -1,0 +1,13 @@
+[project]
+name = "hybrid_assistant"
+version = "0.1.0"
+description = "Hybrid offline–online voice assistant (VOSK, pyttsx3, OpenWeather)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+requests = "*"
+
+[tool.poetry.dev-dependencies]
+pytest = "*"

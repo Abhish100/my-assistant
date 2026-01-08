@@ -1,0 +1,6 @@
+vosk>=0.3.42
+pyttsx3>=2.90
+python-vlc>=3.0.1912
+requests>=2.28
+pytest>=7.0
+sounddevice>=0.4.6  # optional: for recording audio if using sounddevice + vosk
